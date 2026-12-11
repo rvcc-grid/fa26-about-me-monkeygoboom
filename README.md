@@ -26,6 +26,15 @@
 ## Citations
     The following websties were used during the development of my About Me Website:
      https://getavataaars.com/
+     https://www.figma.com/
+     https://favicon.io/favicon-converter/
+     
+## Logo and Favicon
+    I created a personal logo using Figma to replace to the original BOB logo.
+
+    I also created a favicon using my logo.
+
+![Personal Logo](<Adding HTML, Images, Text/img/JS_Logo.svg>)
 
 ## License
     Copyright © 2026 Sunny Jerrin. All Rights Reserved.

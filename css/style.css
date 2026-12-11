@@ -1,3 +1,4 @@
+/* General Website styling */
 body {
     font-family:Bodoni Moda ;
     background-color:#B34D00;
@@ -5,19 +6,21 @@ body {
     
 }
 
+/* Heading Styles */
 h1, h2, h3, h4, h5, h6 {
     font-family: Cinzel;
-    font-size: 60pt;
+    font-size: 4rem;
 }
 
 h2{
     margin: 0.1em;
 }
-
+/* Header Styling */
 header{
     text-align: center;
 }
 
+/* Hero Section */
 #Hero {
     text-align: Center;
     font-size: 25pt;
@@ -27,25 +30,30 @@ header{
     border: 3px solid #245A2A;
 }
 
+/* Hero image styling */
 #Hero img {
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
 }
 
+/* Bio Section */
 #Bio {
     font-size: 18pt;
     padding: 20px;
     text-align: center;
 }
 
+/* Hobbies section */
 #Hobbies {
     display: flex;
     flex-direction: column;
     text-align: Center;
-    font-size: 25pt;
-    
-    
-  
-}
+    font-size: 1.75rem;
+     
+  }
+
+  /* Hobbies list */
 #Hobbies li {
     text-align: Center;
     font-size: 25pt;
@@ -60,26 +68,46 @@ header{
     
 }
 
+/* Photo Gallery Section */
+
 #Boardgame_images{
     text-align: center;
 
 }
+/* Gallery Images*/
+
 #Boardgame_images img {
-    text-align: center;
+    max-width: 100%;
+    Height: auto;
     border: 3px solid #4A2E1B;
     padding: 4pt;
-
-    
+    Border-radius: 10px; 
     
 }
 
+/* Image Hover Effect */
+
+#Boardgame_images img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(74,46,27,0.3);
+}
+
+/* Image Captions */
+#boardgame_images figcaption{
+    Margin-top:10px;
+    font-style: italic;
+    color:#FFF7E8;
+}
+
+/* Makes the mbedded vido responsive to different sizes */
 .videowrapper {
     position: relative;
     padding-bottom: 56.25%;
-    padding: top 25px;
+    padding-top: 25px;
     height: 0px;
 }
 
+/* keeps the video inside the container */
 .videowrapper iframe {
     position: absolute;
     left:0px;
@@ -168,11 +196,31 @@ footer {
     margin-top: 10pt;
 }
 
-/* tablet size */
-@media screen and (min-width: 60em) {
+/* tablet Layout */
+@media screen and (min-width: 48em) {
+    h1, h2, h3, h4, h5, h6 {
+        font-size: 3rem;
+    }
+
+    /* Tablet Bio */
+    #Bio {
+        max-width: 800px;
+        margin: auto;
+        font-size: 2rem;
+        line-height: 1.6;
+
+    }
+    /* Tablet Hobbies */
+    #Hobbies {
+        max-width: 800px;
+        margin: auto;
+        font-size: 2rem;
+        line-height: 1.6;
+    }
+    /*Tablet Gallery */
     figure {
         display: grid;
-        grid-template-columns: 2fr 1fr;
+        grid-template-columns: 60% 40%;
         border: 3px solid #245A2A;
         padding: 4pt;
 
@@ -205,6 +253,17 @@ footer {
 
 /* large screen size */
 @media screen and (min-width: 100em) {
+
+    /* Large screen Bio */
+    #Bio {
+        max-width: 1500px;
+        margin: auto;
+    }
+    /* Large Screen Hobbies */
+    #Hobbies{
+        max-width: 1500px;
+        margin: auto;
+    }
 
     #Boardgame_images img{
         display: grid;
