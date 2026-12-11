@@ -1,7 +1,7 @@
 body {
     font-family:Bodoni Moda ;
     background-color:#B34D00;
-    color: #1F00B3
+    color: #FFF7E8;
     
 }
 
@@ -21,10 +21,10 @@ header{
 #Hero {
     text-align: Center;
     font-size: 25pt;
-    background-color: #5E3A1F;
-    color: #02B300;
+    background-color: #4A2E1B;
+    color: #FFF7E8;
     padding: 10px;
-    border: 3px solid #02B300;
+    border: 3px solid #245A2A;
 }
 
 #Hero img {
@@ -49,9 +49,9 @@ header{
 #Hobbies li {
     text-align: Center;
     font-size: 25pt;
-    background-color: #5E3A1F;
-    border: 3px solid #02B300;
-    color: #02B300;
+    background-color: #4A2E1B;
+    border: 3px solid #245A2A;
+    color: #FFF7E8;
     margin: 10pt;
     list-style: none;
     padding: 10pt;
@@ -66,7 +66,7 @@ header{
 }
 #Boardgame_images img {
     text-align: center;
-    border: 3px solid #5E3A1F;
+    border: 3px solid #4A2E1B;
     padding: 4pt;
 
     
@@ -93,7 +93,7 @@ header{
 #midterm_video {
     text-align: Center;
     margin-top: 200px;
-    border: 3px solid #02B300 ;
+    border: 3px solid #245A2A ;
     padding: 5pt;
 
 }
@@ -108,10 +108,10 @@ header{
 }
 
 #contact fieldset {
-    background-color: #5E3A1F;
-    border: 3px solid #02B300;
+    background-color: #4A2E1B;
+    border: 3px solid #245A2A;
     padding: 15px;
-    color: #02B300;
+    color: #FFF7E8;
 }
 
 #contact input:not([type="radio"]),
@@ -121,7 +121,7 @@ header{
     padding: 8px;
     margin: 8px 0;
     box-sizing: border-box;
-    border: 1px solid #02B300;
+    border: 1px solid #245A2A;
 }
 
 #contact input[type="radio"] {
@@ -140,16 +140,16 @@ header{
 }
 
 #contact button {
-    background-color: #02B300;
-    color: #5E3A1F;
+    background-color: #245A2A;
+    color: #FFF7E8;
     padding: 10px 20px;
-    border: 2px solid #02B300;
+    border: 2px solid #245A2A;
     cursor: pointer;
 }
 
 #contact button:hover {
-    background-color: #5E3A1F;
-    color: #02B300;
+    background-color: #4A2E1B;
+    color: #245A2A;
 }
 
 
@@ -161,9 +161,9 @@ footer {
 
     text-align: left;
     font-size: 10pt;
-    color: #02B300;
-    background-color: #5E3A1F;
-    border: 3px solid #02B300;
+    color: #245A2A;
+    background-color: #4A2E1B;
+    border: 3px solid #245A2A;
     padding: 10px;
     margin-top: 10pt;
 }
@@ -173,7 +173,7 @@ footer {
     figure {
         display: grid;
         grid-template-columns: 2fr 1fr;
-        border: 3px solid #02B300;
+        border: 3px solid #245A2A;
         padding: 4pt;
 
     }
@@ -196,7 +196,7 @@ footer {
               float: inline-start; 
               margin-inline-end: 12px;
               margin-block-start: 4px;
-              border: 3px solid #5E3A1F;
+              border: 3px solid #4A2E1B;
               padding: 2rem;
               margin-right: 12px;
     }
