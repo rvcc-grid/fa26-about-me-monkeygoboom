@@ -28,6 +28,12 @@
      https://getavataaars.com/
      https://www.figma.com/
      https://favicon.io/favicon-converter/
+     https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:hover
+        explains how the :hover works
+     https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/transition
+        Explains how CSS transitions creat e smooth changes between styles.
+     https://www.w3schools.com/css/css3_images_hover.asp
+        gives expamples of different image hover effects.
      
 ## Logo and Favicon
     I created a personal logo using Figma to replace to the original BOB logo.
@@ -35,6 +41,10 @@
     I also created a favicon using my logo.
 
 ![Personal Logo](<Adding HTML, Images, Text/img/JS_Logo.svg>)
+
+## Blog Article
+    For my blog  article, I chose to research CSS image hover effects. I learned how the :hover psuedo-class, transform, transition and box-shadow properties can be used to make images more interactive.
+    I also included a working example using an image from my boardgame collection.
 
 ## License
     Copyright © 2026 Sunny Jerrin. All Rights Reserved.
