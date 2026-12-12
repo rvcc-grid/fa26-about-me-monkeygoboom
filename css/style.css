@@ -257,8 +257,6 @@ header{
 
 
 
-
-
 footer {
 
     text-align: left;
@@ -320,8 +318,9 @@ footer {
               border: 3px solid #4A2E1B;
               padding: 2rem;
               margin-right: 12px;
+        }
     }
-    }
+   
 }
 
 /* large screen size */

@@ -46,6 +46,11 @@
     For my blog  article, I chose to research CSS image hover effects. I learned how the :hover psuedo-class, transform, transition and box-shadow properties can be used to make images more interactive.
     I also included a working example using an image from my boardgame collection.
 
+## Navigation BAr
+    My website includes a responsive navigation bar that allows visiots to easily move between different sections.
+    For smaller screens, I added a hamburger menu.
+    On larger screens, the navigation links are displayed horizontally, making it easier for vistors to navigate the website.
+
 ## License
     Copyright © 2026 Sunny Jerrin. All Rights Reserved.
 
