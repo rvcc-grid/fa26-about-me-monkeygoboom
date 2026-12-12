@@ -1,57 +1,74 @@
+/* General Website styling */
 body {
     font-family:Bodoni Moda ;
     background-color:#B34D00;
-    color: #1F00B3
+    color: #FFF7E8;
     
 }
 
+/* Heading Styles */
 h1, h2, h3, h4, h5, h6 {
     font-family: Cinzel;
-    font-size: 60pt;
+    font-size: 4rem;
 }
 
 h2{
     margin: 0.1em;
 }
-
+/* Header Styling */
 header{
     text-align: center;
 }
 
+/* Hero Section */
 #Hero {
     text-align: Center;
     font-size: 25pt;
-    background-color: #5E3A1F;
-    color: #02B300;
+    background-color: #4A2E1B;
+    color: #FFF7E8;
     padding: 10px;
-    border: 3px solid #02B300;
+    border: 3px solid #245A2A;
 }
 
+/* Hero image styling */
 #Hero img {
-    width: 400px;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
 }
 
+/* Bio Section */
 #Bio {
     font-size: 18pt;
     padding: 20px;
     text-align: center;
 }
 
+/* Hobbies section */
 #Hobbies {
     display: flex;
     flex-direction: column;
     text-align: Center;
-    font-size: 25pt;
+    font-size: 1.75rem;
+     
+  }
+
+#Hobbies H2 {
+    background-color: #4A2E1B;
+    color: #FFF7E8;
+    padding: 10px;
+    border: 3px solid #245A2A;
     
-    
-  
-}
+
+  }
+
+  /* Hobbies list */
 #Hobbies li {
     text-align: Center;
     font-size: 25pt;
-    background-color: #5E3A1F;
-    border: 3px solid #02B300;
-    color: #02B300;
+    background-color: #4A2E1B;
+    border: 3px solid #245A2A;
+    color: #FFF7E8;
     margin: 10pt;
     list-style: none;
     padding: 10pt;
@@ -60,26 +77,99 @@ header{
     
 }
 
+/* Photo Gallery Section */
+
 #Boardgame_images{
     text-align: center;
 
 }
-#Boardgame_images img {
-    text-align: center;
-    border: 3px solid #5E3A1F;
-    padding: 4pt;
 
-    
+#Boardgame_images h2{
+    background-color: #4A2E1B;
+    color: #FFF7E8;
+    padding: 10px;
+    border: 3px solid #245A2A;
     
 }
 
+/* Gallery Images*/
+
+#Boardgame_images img {
+    max-width: 100%;
+    Height: auto;
+    border: 3px solid #4A2E1B;
+    padding: 4pt;
+    Border-radius: 10px; 
+    
+}
+
+/* Image Hover Effect */
+
+#Boardgame_images img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(74,46,27,0.3);
+}
+
+/* Image Captions */
+#boardgame_images figcaption{
+    Margin-top:10px;
+    font-style: italic;
+    color:#FFF7E8;
+}
+
+/* Blog Article Headings */
+#article h2 {
+    font-size: 4rem;
+    text-align: center;
+    background-color: #4A2E1B;
+    color: #FFF7E8;
+    padding: 10px;
+    border: 3px solid #245A2A;
+}
+#article h3{
+    font-size: 2.75rem;
+}
+
+/* Blog Article Styling */
+
+#article{
+    max-width: 1500px;
+    margin:30px auto;
+    padding: 20px;
+    font-family: Bodoni Moda, serif;
+    font-size: 1.75rem;
+    
+}
+
+/* Blog Hover Effect Example */
+.hover-example {
+    text-align: center;
+    margin: 30px;
+}
+/* Image Styling */
+.hover-example img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #4A2E1B;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+/* Hover Effect */
+.hover-example img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(74,46,27,0.5);
+}
+
+/* Makes the embedded vido responsive to different sizes */
 .videowrapper {
     position: relative;
     padding-bottom: 56.25%;
-    padding: top 25px;
+    padding-top: 25px;
     height: 0px;
 }
 
+/* keeps the video inside the container */
 .videowrapper iframe {
     position: absolute;
     left:0px;
@@ -93,13 +183,25 @@ header{
 #midterm_video {
     text-align: Center;
     margin-top: 200px;
-    border: 3px solid #02B300 ;
     padding: 5pt;
+    background-color: #4A2E1B;
+    color: #FFF7E8;
+    padding: 10px;
+    border: 3px solid #245A2A;
 
 }
 
 
 /* Contact Form Styling */
+
+#contact h2{
+    background-color: #4A2E1B;
+    color: #FFF7E8;
+    padding: 10px;
+    margin-top: 5pt;
+    border: 3px solid #245A2A;
+    text-align: center;
+}
 
 #contact form {
     width: 90%;
@@ -108,10 +210,10 @@ header{
 }
 
 #contact fieldset {
-    background-color: #5E3A1F;
-    border: 3px solid #02B300;
+    background-color: #4A2E1B;
+    border: 3px solid #245A2A;
     padding: 15px;
-    color: #02B300;
+    color: #FFF7E8;
 }
 
 #contact input:not([type="radio"]),
@@ -121,7 +223,7 @@ header{
     padding: 8px;
     margin: 8px 0;
     box-sizing: border-box;
-    border: 1px solid #02B300;
+    border: 1px solid #245A2A;
 }
 
 #contact input[type="radio"] {
@@ -140,19 +242,17 @@ header{
 }
 
 #contact button {
-    background-color: #02B300;
-    color: #5E3A1F;
+    background-color: #245A2A;
+    color: #FFF7E8;
     padding: 10px 20px;
-    border: 2px solid #02B300;
+    border: 2px solid #245A2A;
     cursor: pointer;
 }
 
 #contact button:hover {
-    background-color: #5E3A1F;
-    color: #02B300;
+    background-color: #4A2E1B;
+    color: #245A2A;
 }
-
-
 
 
 
@@ -161,19 +261,39 @@ footer {
 
     text-align: left;
     font-size: 10pt;
-    color: #02B300;
-    background-color: #5E3A1F;
-    border: 3px solid #02B300;
+    color: #FFF7E8;
+    background-color: #4A2E1B;
+    border: 3px solid #245A2A;
     padding: 10px;
     margin-top: 10pt;
 }
 
-/* tablet size */
-@media screen and (min-width: 60em) {
+/* tablet Layout */
+@media screen and (min-width: 48em) {
+    h1, h2, h3, h4, h5, h6 {
+        font-size: 3rem;
+    }
+
+    /* Tablet Bio */
+    #Bio {
+        max-width: 800px;
+        margin: auto;
+        font-size: 2rem;
+        line-height: 1.6;
+
+    }
+    /* Tablet Hobbies */
+    #Hobbies {
+        max-width: 800px;
+        margin: auto;
+        font-size: 2rem;
+        line-height: 1.6;
+    }
+    /*Tablet Gallery */
     figure {
         display: grid;
-        grid-template-columns: 2fr 1fr;
-        border: 3px solid #02B300;
+        grid-template-columns: 60% 40%;
+        border: 3px solid #245A2A;
         padding: 4pt;
 
     }
@@ -186,8 +306,7 @@ footer {
     }
 
     #article div {
-        max-width: 100%;
-        columns: 20rem;
+        
        
         p:first-of-type::first-letter {
              font-size: 5rem;
@@ -196,15 +315,27 @@ footer {
               float: inline-start; 
               margin-inline-end: 12px;
               margin-block-start: 4px;
-              border: 3px solid #5E3A1F;
+              border: 3px solid #4A2E1B;
               padding: 2rem;
               margin-right: 12px;
+        }
     }
-}
+   
 }
 
 /* large screen size */
 @media screen and (min-width: 100em) {
+
+    /* Large screen Bio */
+    #Bio {
+        max-width: 1500px;
+        margin: auto;
+    }
+    /* Large Screen Hobbies */
+    #Hobbies{
+        max-width: 1500px;
+        margin: auto;
+    }
 
     #Boardgame_images img{
         display: grid;
